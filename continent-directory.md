@@ -4,4 +4,4 @@ It contains the countrys directories (for example, **_rus\\_** directory in **_e
 
 For example, ea\\ directory make contains [[en|English language]]\\ directory for common programming commens language.
 
-Also may be a **_culture\\na\\usa\\en-en_** directory for American english, inherits standart **_culture\\ea\\en_**, iherits **_[[culture\\an\\ascii_|ascii language]]**, iherits **_[[culture\\an\\draft_|draft language]]**.
+Also may be a **_culture\\na\\usa\\en-en_** directory for American english, inherits standart **_culture\\ea\\en_**, iherits **_[[culture\\an\\ascii|ascii language]]_**, iherits **_[[culture\\an\\draft|draft language]]_**.
