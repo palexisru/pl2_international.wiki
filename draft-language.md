@@ -2,4 +2,4 @@
 
 standart directory: **culture\an\draft**
 
-From this language inherits [[ascii language]].
+From this language inherits [[ascii language]] from which inherit other languages.
