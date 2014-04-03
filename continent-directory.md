@@ -1,4 +1,4 @@
-The directory in main [[culture\\|culture directory]] directory/
+The directory in main [[culture\|culture directory]] directory/
 
 It contains the countrys directories (for example, **_rus\\_** directory in **_ea\\_** directory, or **_usa\\_** directory in **_na\\_** directory ), and make contain language directory for main language, inherited from [[draft|draft language]] or [[ascii|ascii language]].
 
