@@ -4,6 +4,6 @@ This project support http://github.com/palexisru/pl2_rus/wiki/. It contains [[hi
 
 Main ideas:
 
-Above hierarchies are located catalogs of [[continents directorys|continent directory]], below - catalogs of the countries or [[common languages|common language]]. In catalogs of the countries catalogs of languages are located. For language designation of language and inherited language is used (if not inherited language is **[[ascii|ascii language]]** or **[[draft|draft language]]**).
-
 Topmost catalog named [[culture|culture directory]].
+
+Above hierarchies are located catalogs of [[continents directorys|continent directory]], below - catalogs of the countries or [[common languages|common language]]. In catalogs of the countries catalogs of languages are located. For language designation of language and inherited language is used (if not inherited language is **[[ascii|ascii language]]** or **[[draft|draft language]]**).
