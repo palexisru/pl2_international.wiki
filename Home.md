@@ -1,6 +1,6 @@
 Welcome to the pl2_international wiki!
 
-This project support http://github.com/palexisru/pl2_rus. It contains [[hierarchical structury of XML]] files, and some utilites.
+This project support http://github.com/palexisru/pl2_rus/wiki/. It contains [[hierarchical structury of XML]] files, and some utilites.
 
 Main ideas:
 
