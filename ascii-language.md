@@ -4,4 +4,4 @@ standart directory: **culture\an\ascii**
 
 This language inherits [[draft language]].
 
-All languages mast inherits from **ascii** language, if possible.
+All languages must inherits from **ascii** language, if possible.
