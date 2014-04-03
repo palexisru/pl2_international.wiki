@@ -1,1 +1,7 @@
 Welcome to the pl2_international wiki!
+
+This project support http://github.com/palexisru/pl2_rus. It contains [[hierarchical structury of XML]] files, and some utilites.
+
+Main ideas:
+
+Above hierarchies are located catalogs of [[continents directorys]], below - catalogs of the countries or [[common languages|common language]]. In catalogs of the countries catalogs of languages are located. For language designation of language and inherited language is used (if not inherited language is **[[ascii|ascii language]]** or **[[draft|draft language]]**).
