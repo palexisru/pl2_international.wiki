@@ -2,4 +2,4 @@ English language is standart for many programming language. But people for whom 
 
 The computer can translate from one language on another. The computer needs to have only the dictionary for the translation.
 
-The dictionary for ascii supports translation tables. English may inherits standart  **[[culture\an\ascii|ascii language]]**, and language doesn't need additions if the speech doesn't go about a dialect.
+The dictionary for **[[culture\an\ascii|ascii language]]** supports translation tables in English. English may inherits standart  **[[culture\an\ascii|ascii language]]**, and language doesn't need additions if the speech doesn't go about a dialect.
