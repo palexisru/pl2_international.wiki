@@ -8,4 +8,4 @@ Topmost catalog named [[culture|culture directory]].
 
 Above hierarchies are located catalogs of [[continents directorys|continent directory]], below - catalogs of the countries or [[common languages|common language]]. In catalogs of the countries catalogs of languages are located. For language designation of language and inherited language is used (if not inherited language is **[[ascii|ascii language]]** or **[[draft|draft language]]**).
 
-Also this project get a [[culture utilite]] C# sourse.
+Also this project contains the [[culture utilite]] C# sourse.
