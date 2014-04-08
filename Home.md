@@ -6,6 +6,6 @@ Main ideas:
 
 Topmost catalog named [[culture|culture directory]].
 
-Above hierarchies are located catalogs of [[continents directorys|continent directory]], below - catalogs of the countries or [[common languages|common language]]. In catalogs of the countries catalogs of languages are located. For language designation of language and inherited language is used (if not inherited language is **[[ascii|ascii language]]** or **[[draft|draft language]]**).
+Above hierarchies are located catalogs of [[continents directorys|continent directory]], below - catalogs of the countries or [[common languages|common language]]. In catalogs of the countries catalogs of languages are located. For language designation of language and inherited language is used (if not inherited language is **[[ascii|ascii language]]** or **[[draft|draft language]]**). Every language directory get a [[culture.xml| file culture.xml]] file and subdirectories for any programs.
 
 Also this project contains the [[culture utilite]] C# sourse.
