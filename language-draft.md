@@ -2,7 +2,7 @@
 
 standart directory: **culture\an\draft**
 
-From this language inherits [[ascii language]] from which inherit other languages.
+From this language inherits [[ascii language|language ascii]] from which inherit other languages.
 
 Standard writing of verbose operators and identifiers - through underlining. It will help machine translation of names. For example - 
 `User_console dot_without_spaces__sign write_line parentheses_open__sign parentheses_close__sign`
