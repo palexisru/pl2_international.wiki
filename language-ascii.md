@@ -2,7 +2,7 @@
 
 standart directory: **culture\an\ascii**
 
-This language inherits [[draft language]].
+This language inherits [[draft language|language draft]].
 
 All languages must inherits from **ascii** language, if possible.
 
